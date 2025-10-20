@@ -1,0 +1,172 @@
+@font-face {
+    font-family: 'sego';
+    src: url('Sego/SEGO.ttf') format('truetype');
+}
+
+body {
+    font-size: 1.2rem;
+    font-family: 'Poppins', sans-serif !important;
+    min-height: 2000px;
+    background-image: url('img/background.png');
+    overflow-x: hidden;
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    background: url('img/hero.png') center center/cover no-repeat;
+}
+
+.hero a,
+.info a,
+.rsvp a {
+    font-size: 16px;
+    color: #001b3d;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 
+    0px 0px 10px rgb(255, 255, 255),
+    0px 0px 20px rgba(255, 255, 255, 0.782);
+}
+
+.hero a:hover ,
+.info a:hover ,
+.rsvp a:hover {
+    background-color: #001b3d00;
+    color: rgb(255, 255, 255);
+}
+
+/* Font Effect */
+/* .glow-text {
+    font-family: 'sego', serif;
+    font-size: 54px;
+    color: #ffffff;
+    text-align: center;
+    letter-spacing: 2px;
+    text-shadow:
+        5px 2px rgba(255, 255, 255, 0.359);
+    Layered glow soft
+} */
+
+.shadow-text {
+    font-family: 'sego', serif;
+    font-size: 54px;
+    color: #ffffff;
+    text-align: center;
+    letter-spacing: 2px;
+    text-shadow:
+        3px 3px 4px rgba(0, 0, 0, 0.5);
+    /* Layered glow soft */
+}
+
+.glow {
+    font-family: 'sego', serif;
+    font-size: 48px;
+    color: #ffffff;
+    text-align: center;
+    text-shadow:
+        0 0 4px #ffffff,
+        0 0 6px rgb(255, 255, 255) !important;
+}
+
+/* Info Section */
+.info {
+    min-height: 100vh;
+    background: url('img/info.png') center center/cover no-repeat;
+}
+
+/* Gallery Section */
+.gallery {
+    position: relative;
+    min-height: 100vh; /* tinggi layar */
+    padding: 60px 0;
+    overflow: hidden;  /* biar ga nabrak */
+}
+
+.gallery::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh; /* hanya setinggi layar */
+    background: url('img/Gallery.png') center center/cover no-repeat;
+    z-index: -1;
+}
+
+/* RSVP Section */
+.rsvp {
+    min-height: 100vh;
+    background: url('img/info.png') center center/cover no-repeat;
+}
+
+/* Penutupan Section */
+.penutupan {
+    min-height: 100vh;
+    background: url('img/Gallery.png') center center/cover no-repeat;
+}
+
+/* Footer Style */
+footer {
+    background-color: #001b3d;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+footer ul li a{
+    color: white;
+    font-size: 1.5rem;
+}
+
+
+/* Audio Icon */
+.audio-icon-wrapper {
+    width: 4rem;
+    height: 4rem;
+    font-size: 4rem;
+    position: fixed;
+    bottom: 2.5rem;
+    right: 2rem;
+    cursor: pointer;
+    color: white !important;
+    /* opacity: 0.5; Agar Icon agak transparan */
+    /* mix-blend-mode: difference;  Agar Blending Mode Berfungsi */
+    animation: rotating 4s linear infinite;
+    transform-origin: center;
+    /* Agar Poros lingkaran berada di tengah */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    line-height: 0;
+}
+
+@keyframes rotating {
+    from {
+        transform: rotate(0);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 768px) {
+    img.jbo{ width: 80px !important;}
+    img.oneska{ width: 75px !important;}
+    main h4 { font-size: 1rem !important; padding: 0px 20px;}
+    main p { font-size: 0.8rem !important; padding: 0px 20px;}
+    main h1 { padding: 0px 20px;}
+    .rsvp h3 { font-size: 32px !important;}
+    .home h5 { font-size: 16px !important; padding: 0px 20px;}
+    .home h6 { font-size: 12px !important; padding: 0px 20px;}
+    .info h5 { font-size: 16px !important; padding: 0px 20px;}
+    .info h6 { font-size: 12px !important; padding: 0px 20px;}
+
+
+
+}
+
+@media (min-width: 769px) {
+    .home h6 , .penutupan p { padding: 0px 130px;}
+    .rsvp h3 { font-size: 54px !important;}
+}
